@@ -1,0 +1,13 @@
+# --- Motores de Visión y Geometría ---
+cmake==4.2.3
+face-recognition==1.3.0
+
+# --- Procesamiento Numérico y Científico ---
+# Versión 1.26.x para evitar conflictos con NumPy 2.0
+numpy==1.26.4
+scipy==1.10.1
+opencv-python==4.8.0.74
+
+# --- Alertas y Control de Hardware ---
+plyer==2.1.0
+screen-brightness-control==0.23.0
